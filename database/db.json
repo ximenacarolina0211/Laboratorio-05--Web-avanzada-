@@ -1,0 +1,96 @@
+{
+  "tickets": [
+    {
+      "id": "a1b2c3d4",
+      "title": "Problema A",
+      "description": "Error en la carga de imágenes",
+      "status": "nuevo",
+      "priority": "medium",
+      "assignedUser": "juanperez@gmail.com"
+    },
+    {
+      "id": "e5f6g7h8",
+      "title": "Problema B",
+      "description": "No se recibe correo de confirmación",
+      "status": "nuevo",
+      "priority": "medium",
+      "assignedUser": "maria.lopez@gmail.com"
+    },
+    {
+      "id": "i9j0k1l2",
+      "title": "Problema C",
+      "description": "La página se queda cargando",
+      "status": "nuevo",
+      "priority": "medium",
+      "assignedUser": "carlos.gomez@gmail.com"
+    },
+    {
+      "id": "m3n4o5p6",
+      "title": "Problema D",
+      "description": "No se pueden subir archivos",
+      "status": "nuevo",
+      "priority": "medium",
+      "assignedUser": "laura.ramirez@gmail.com"
+    },
+    {
+      "id": "q7r8s9t0",
+      "title": "Problema E",
+      "description": "Error al guardar la información",
+      "status": "nuevo",
+      "priority": "medium",
+      "assignedUser": "jose.silva@gmail.com"
+    },
+    {
+      "id": "u1v2w3x4",
+      "title": "Problema 1",
+      "description": "Ocurrió un error en el sistema",
+      "status": "nuevo",
+      "priority": "medium",
+      "assignedUser": "ximena@gmail.com"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "n5o6p7q8",
+      "type": "email",
+      "message": "Nuevo ticket creado: Problema A",
+      "status": "pending",
+      "ticketId": "a1b2c3d4"
+    },
+    {
+      "id": "r9s0t1u2",
+      "type": "email",
+      "message": "Nuevo ticket creado: Problema B",
+      "status": "pending",
+      "ticketId": "e5f6g7h8"
+    },
+    {
+      "id": "v3w4x5y6",
+      "type": "email",
+      "message": "Nuevo ticket creado: Problema C",
+      "status": "pending",
+      "ticketId": "i9j0k1l2"
+    },
+    {
+      "id": "z7a8b9c0",
+      "type": "email",
+      "message": "Nuevo ticket creado: Problema D",
+      "status": "pending",
+      "ticketId": "m3n4o5p6"
+    },
+    {
+      "id": "d1e2f3g4",
+      "type": "email",
+      "message": "Nuevo ticket creado: Problema E",
+      "status": "pending",
+      "ticketId": "q7r8s9t0"
+    },
+    {
+      "id": "h5i6j7k8",
+      "type": "email",
+      "message": "Nuevo ticket creado: Problema 1",
+      "status": "pending",
+      "ticketId": "u1v2w3x4"
+    }
+  ]
+}
